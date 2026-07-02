@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="医療物流・食品物流の課題を現場力で解決。ハマキョウレックス中部支社の物流受託サービス。センター見学・物流相談・お問い合わせはこちら。">
+    <meta name="keywords" content="物流,医療物流,食品物流,物流受託,ハマキョウレックス">
+    <title>物流の課題を現場力で解決 | ハマキョウレックス中部支社</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <span class="header__logo-text">ハマキョウレックス</span>
+                <span class="header__logo-sub">中部支社</span>
+            </div>
+            <nav class="header__nav">
+                <button class="header__menu-toggle" aria-label="メニューを開く">
+                    <span class="header__menu-icon"></span>
+                </button>
+                <ul class="header__menu">
+                    <li><a href="#solutions">サービス</a></li>
+                    <li><a href="#facilities">設備紹介</a></li>
+                    <li><a href="#flow">ご利用の流れ</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+            <div class="header__ctas">
+                <button class="btn btn--secondary" onclick="scrollToSection('contact')">無料で物流相談する</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ヒーロー -->
+    <section class="hero" id="hero">
+        <div class="hero__background">
+            <img src="./images/hero-bg.jpg" alt="物流センターと配送トラック" class="hero__image">
+            <div class="hero__overlay"></div>
+        </div>
+        <div class="hero__content">
+            <h1 class="hero__title">
+                物流のお悩みを、<br><span class="hero__highlight">現場力</span>で解決。
+            </h1>
+            <p class="hero__description">
+                医療・ドラッグストア・食品物流で、現場で培ったノウハウを活かし、最適な物流をご提案します。
+            </p>
+            <div class="hero__ctas">
+                <button class="btn btn--primary" onclick="scrollToSection('contact')">センター見学を申し込む</button>
+                <button class="btn btn--outline" onclick="scrollToSection('contact')">無料で物流相談する</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 課題提起 -->
+    <section class="challenges" id="challenges">
+        <div class="container">
+            <h2 class="section-title">こんなお悩みはありませんか？</h2>
+            <div class="challenges__grid">
+                <div class="challenge-card">
+                    <div class="challenge-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 12H5M12 19l7-7-7-7"></path>
+                        </svg>
+                    </div>
+                    <h3 class="challenge-card__title">納品ロールが増減で管理が大変</h3>
+                </div>
+
+                <div class="challenge-card">
+                    <div class="challenge-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 6l6 6-6 6"></path>
+                        </svg>
+                    </div>
+                    <h3 class="challenge-card__title">小ロット配送が多くコストがかさむ</h3>
+                </div>
+
+                <div class="challenge-card">
+                    <div class="challenge-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="1"></circle>
+                            <circle cx="19" cy="12" r="1"></circle>
+                            <circle cx="5" cy="12" r="1"></circle>
+                        </svg>
+                    </div>
+                    <h3 class="challenge-card__title">人手不足で現場回らない</h3>
+                </div>
+
+                <div class="challenge-card">
+                    <div class="challenge-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2v20M2 12h20"></path>
+                        </svg>
+                    </div>
+                    <h3 class="challenge-card__title">温度管理や品質管理に不安がある</h3>
+                </div>
+
+                <div class="challenge-card">
+                    <div class="challenge-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 12l6 6 12-12"></path>
+                        </svg>
+                    </div>
+                    <h3 class="challenge-card__title">流通加工や検品までまとめて頼みたい</h3>
+                </div>
+
+                <div class="challenge-card">
+                    <div class="challenge-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="challenge-card__title">物流コストを真摯に削りたい</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 選ばれる理由 -->
+    <section class="reasons" id="reasons">
+        <div class="container">
+            <h2 class="section-title">ハマキョウレックスが選ばれる理由</h2>
+            <div class="reasons__grid">
+                <div class="reason-card">
+                    <div class="reason-card__number">01</div>
+                    <h3 class="reason-card__title">医療物流20年の信頼</h3>
+                    <p class="reason-card__description">医療機関との密接な関係により、医療品質基準を守りながら、効率的な物流を実現しています。</p>
+                </div>
+
+                <div class="reason-card">
+                    <div class="reason-card__number">02</div>
+                    <h3 class="reason-card__title">複数の温度帯に対応</h3>
+                    <p class="reason-card__description">常温・冷蔵・冷凍など、様々な品質要件に対応できる設備を保有しています。</p>
+                </div>
+
+                <div class="reason-card">
+                    <div class="reason-card__number">03</div>
+                    <h3 class="reason-card__title">現場主義のコンサルティング</h3>
+                    <p class="reason-card__description">実際の施設を見学いただき、現場のプロが最適なプランをご提案します。</p>
+                </div>
+
+                <div class="reason-card">
+                    <div class="reason-card__number">04</div>
+                    <h3 class="reason-card__title">自動化・省人化への投資</h3>
+                    <p class="reason-card__description">最新のマテハン設備により、高速・正確・安全な物流を実現しています。</p>
+                </div>
+
+                <div class="reason-card">
+                    <div class="reason-card__number">05</div>
+                    <h3 class="reason-card__title">ワンストップサービス</h3>
+                    <p class="reason-card__description">保管・配送・流通加工・検品まで、すべてのニーズに対応します。</p>
+                </div>
+
+                <div class="reason-card">
+                    <div class="reason-card__number">06</div>
+                    <h3 class="reason-card__title">透明性のある料金体系</h3>
+                    <p class="reason-card__description">隠れたコストなし。貴社のニーズに応じた最適な料金プランを提示します。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- サービス紹介 -->
+    <section class="services" id="solutions">
+        <div class="container">
+            <h2 class="section-title">まずは現場をご覧ください</h2>
+            <div class="services__grid">
+                <!-- センター見学 -->
+                <div class="service-card service-card--primary">
+                    <div class="service-card__badge">見る</div>
+                    <h3 class="service-card__title">センター見学会</h3>
+                    <p class="service-card__description">実際の施設と運営オペレーションをご覧いただけます。</p>
+                    <div class="service-card__content">
+                        <img src="./images/facility-tour.jpg" alt="センター見学の様子" class="service-card__image">
+                        <ul class="service-card__features">
+                            <li>最新のマテハン設備を体験</li>
+                            <li>品質管理体制を説明</li>
+                            <li>他社事例をご紹介</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn--primary btn--block" onclick="scrollToSection('contact')">センター見学を申し込む</button>
+                </div>
+
+                <!-- 物流相談 -->
+                <div class="service-card service-card--secondary">
+                    <div class="service-card__badge">相談する</div>
+                    <h3 class="service-card__title">無料物流相談</h3>
+                    <p class="service-card__description">貴社の課題をお聞かせください。専門スタッフが最適なプランをご提案します。</p>
+                    <div class="service-card__content">
+                        <img src="./images/consulting.jpg" alt="物流相談の様子" class="service-card__image">
+                        <div class="service-card__process">
+                            <div class="process-step">
+                                <div class="process-step__num">1</div>
+                                <span class="process-step__label">ヒアリング</span>
+                            </div>
+                            <div class="process-arrow">→</div>
+                            <div class="process-step">
+                                <div class="process-step__num">2</div>
+                                <span class="process-step__label">提案資料作成</span>
+                            </div>
+                            <div class="process-arrow">→</div>
+                            <div class="process-step">
+                                <div class="process-step__num">3</div>
+                                <span class="process-step__label">お見積り</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn--secondary btn--block" onclick="scrollToSection('contact')">無料で物流相談する</button>
+                </div>
+
+                <!-- マテハン・設備 -->
+                <div class="service-card service-card--accent">
+                    <div class="service-card__badge">設備を見る</div>
+                    <h3 class="service-card__title">マテハン・設備を見てみませんか？</h3>
+                    <p class="service-card__description">多名のマテハン設備が、貴社の物流効率化を支えています。</p>
+                    <div class="service-card__content">
+                        <img src="./images/equipment.jpg" alt="マテハン設備" class="service-card__image">
+                        <div class="equipment-list">
+                            <span class="equipment-item">自動仕分けライン</span>
+                            <span class="equipment-item">温度管理エリア</span>
+                            <span class="equipment-item">AGV搬送システム</span>
+                        </div>
+                    </div>
+                    <button class="btn btn--outline btn--block" onclick="scrollToSection('contact')">設備・マテハンを見る</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 設備・マテハン紹介スライダー -->
+    <section class="facilities" id="facilities">
+        <div class="container">
+            <h2 class="section-title">見学できる主な設備・マテハン</h2>
+            <div class="facility-slider">
+                <div class="facility-slider__container">
+                    <div class="facility-slide">
+                        <img src="./images/facility-1.jpg" alt="自動仕分けライン" class="facility-slide__image">
+                        <h4 class="facility-slide__title">自動仕分けライン</h4>
+                    </div>
+                    <div class="facility-slide">
+                        <img src="./images/facility-2.jpg" alt="温度管理エリア（冷蔵・冷凍・常温）" class="facility-slide__image">
+                        <h4 class="facility-slide__title">温度管理エリア<br>（冷蔵・冷凍・常温）</h4>
+                    </div>
+                    <div class="facility-slide">
+                        <img src="./images/facility-3.jpg" alt="流通加工エリア（セット組・検品）" class="facility-slide__image">
+                        <h4 class="facility-slide__title">流通加工エリア<br>（セット組・検品）</h4>
+                    </div>
+                    <div class="facility-slide">
+                        <img src="./images/facility-4.jpg" alt="検品・品質管理設備" class="facility-slide__image">
+                        <h4 class="facility-slide__title">検品・品質管理設備</h4>
+                    </div>
+                    <div class="facility-slide">
+                        <img src="./images/facility-5.jpg" alt="購入フォークリフト（AGF）" class="facility-slide__image">
+                        <h4 class="facility-slide__title">購入フォークリフト（AGF）</h4>
+                    </div>
+                    <div class="facility-slide">
+                        <img src="./images/facility-6.jpg" alt="高床保管システム" class="facility-slide__image">
+                        <h4 class="facility-slide__title">高床保管システム</h4>
+                    </div>
+                </div>
+                <button class="facility-slider__btn facility-slider__btn--prev" aria-label="前へ">❮</button>
+                <button class="facility-slider__btn facility-slider__btn--next" aria-label="次へ">❯</button>
+                <div class="facility-slider__dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 実績・数字 -->
+    <section class="stats" id="stats">
+        <div class="container">
+            <h2 class="section-title">私たちの実績</h2>
+            <div class="stats__grid">
+                <div class="stat-card">
+                    <div class="stat-card__number">20+</div>
+                    <p class="stat-card__label">年の医療物流実績</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card__number">500+</div>
+                    <p class="stat-card__label">医療機関との取引</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card__number">99.9%</div>
+                    <p class="stat-card__label">品質達成率</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-card__number">24h</div>
+                    <p class="stat-card__label">緊急対応体制</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ご利用の流れ -->
+    <section class="flow" id="flow">
+        <div class="container">
+            <h2 class="section-title">導入の流れ</h2>
+            <div class="flow__steps">
+                <div class="flow-step">
+                    <div class="flow-step__number">01</div>
+                    <h3 class="flow-step__title">お問い合わせ</h3>
+                    <p class="flow-step__description">ご不明な点やご要望をお聞かせください。</p>
+                </div>
+
+                <div class="flow-arrow">→</div>
+
+                <div class="flow-step">
+                    <div class="flow-step__number">02</div>
+                    <h3 class="flow-step__title">ヒアリング・センター見学</h3>
+                    <p class="flow-step__description">課題をお聞きし、施設をご案内します。</p>
+                </div>
+
+                <div class="flow-arrow">→</div>
+
+                <div class="flow-step">
+                    <div class="flow-step__number">03</div>
+                    <h3 class="flow-step__title">改善提案・お見積り</h3>
+                    <p class="flow-step__description">データに基づいた最適なプランをご提案。</p>
+                </div>
+
+                <div class="flow-arrow">→</div>
+
+                <div class="flow-step">
+                    <div class="flow-step__number">04</div>
+                    <h3 class="flow-step__title">ご契約</h3>
+                    <p class="flow-step__description">契約手続きを進めさせていただきます。</p>
+                </div>
+
+                <div class="flow-arrow">→</div>
+
+                <div class="flow-step">
+                    <div class="flow-step__number">05</div>
+                    <h3 class="flow-step__title">ご契約後・運用開始</h3>
+                    <p class="flow-step__description">運用開始。継続的なサポートを実施。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">よくあるご質問</h2>
+            <div class="faq__container">
+                <div class="faq-item">
+                    <button class="faq-item__header" aria-expanded="false">
+                        <span class="faq-item__question">センター見学にはどのくらい時間がかかりますか？</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__content">
+                        <p>通常は1～1.5時間程度です。貴社のニーズに応じてカスタマイズも可能です。事前にお知らせいただければ、詳しい説明や特定の設備に特化した見学も対応しています。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-item__header" aria-expanded="false">
+                        <span class="faq-item__question">小ロットの対応は可能ですか？</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__content">
+                        <p>はい、対応可能です。小ロットでの効率的な配送方法や、複数荷主の同時配送などで、コスト削減を実現した事例が多くあります。まずはお気軽にご相談ください。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-item__header" aria-expanded="false">
+                        <span class="faq-item__question">緊急対応は対応していますか？</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__content">
+                        <p>医療物流の特性上、24時間対応体制を整えています。緊急時の配送や温度管理のトラブルなど、いつでもお気軽にご連絡ください。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-item__header" aria-expanded="false">
+                        <span class="faq-item__question">流通加工はどのような内容に対応していますか？</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__content">
+                        <p>セット組み、ラベル貼付、検品、梱包など、様々な流通加工に対応しています。詳細な内容については、お気軽にご相談ください。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-item__header" aria-expanded="false">
+                        <span class="faq-item__question">料金はどのように決定されますか？</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__content">
+                        <p>品目、数量、配送先、特殊な対応要件などをお聞きした上で、貴社に最適な料金プランをご提案します。隠れたコストはありません。詳しくはお問い合わせください。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-item__header" aria-expanded="false">
+                        <span class="faq-item__question">契約期間に最低期間はありますか？</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__content">
+                        <p>原則として1年以上のご契約をお願いしていますが、ご状況に応じて柔軟に対応しています。詳細についてはご相談ください。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- お問い合わせ CTA -->
+    <section class="contact-cta" id="contact">
+        <div class="container">
+            <h2 class="section-title">まずは現場をご覧ください</h2>
+            <div class="contact-cta__content">
+                <div class="contact-cta__text">
+                    <p class="contact-cta__description">
+                        営業所に訪れて、実際の現場を見ることで、ハマキョウレックスの強みを体感できます。
+                    </p>
+                    <p class="contact-cta__subtext">
+                        ご質問やご不明な点は、お気軽にお問い合わせください。
+                    </p>
+                </div>
+                <div class="contact-cta__actions">
+                    <button class="btn btn--primary btn--large" onclick="openModal('visit')">
+                        センター見学を申し込む
+                    </button>
+                    <button class="btn btn--secondary btn--large" onclick="openModal('consult')">
+                        無料で物流相談する
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h4 class="footer__title">ハマキョウレックス中部支社</h4>
+                    <p class="footer__info">
+                        〒123-4567<br>
+                        愛知県名古屋市中区○○○○<br>
+                        Tel: 0120-XXX-XXXX<br>
+                        Email: info@hamakyorex.com
+                    </p>
+                </div>
+                <div class="footer__section">
+                    <h4 class="footer__title">サービス</h4>
+                    <ul class="footer__links">
+                        <li><a href="#solutions">物流サービス</a></li>
+                        <li><a href="#facilities">設備紹介</a></li>
+                        <li><a href="#flow">ご利用の流れ</a></li>
+                    </ul>
+                </div>
+                <div class="footer__section">
+                    <h4 class="footer__title">会社情報</h4>
+                    <ul class="footer__links">
+                        <li><a href="#about">企業概要</a></li>
+                        <li><a href="#privacy">プライバシーポリシー</a></li>
+                        <li><a href="#terms">利用規約</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2026 Hamakyorex Chubu Branch. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- モーダル（お問い合わせフォーム） -->
+    <div class="modal" id="contactModal">
+        <div class="modal__overlay" onclick="closeModal()"></div>
+        <div class="modal__content">
+            <button class="modal__close" aria-label="閉じる" onclick="closeModal()">×</button>
+            <h3 class="modal__title" id="modalTitle">お問い合わせ</h3>
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="name" class="form-label">お名前 <span class="form-required">*</span></label>
+                    <input type="text" id="name" name="name" class="form-input" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="company" class="form-label">会社名 <span class="form-required">*</span></label>
+                    <input type="text" id="company" name="company" class="form-input" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email" class="form-label">メールアドレス <span class="form-required">*</span></label>
+                    <input type="email" id="email" name="email" class="form-input" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone" class="form-label">電話番号</label>
+                    <input type="tel" id="phone" name="phone" class="form-input">
+                </div>
+
+                <div class="form-group">
+                    <label for="inquiry" class="form-label">お問い合わせ内容 <span class="form-required">*</span></label>
+                    <select id="inquiry" name="inquiry" class="form-input" required>
+                        <option value="">選択してください</option>
+                        <option value="center_visit">センター見学を希望</option>
+                        <option value="consultation">物流相談を希望</option>
+                        <option value="equipment_inquiry">設備について質問</option>
+                        <option value="other">その他のお問い合わせ</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message" class="form-label">メッセージ</label>
+                    <textarea id="message" name="message" class="form-input form-textarea" rows="5" placeholder="お問い合わせ内容をご入力ください。"></textarea>
+                </div>
+
+                <div class="form-group form-group--checkbox">
+                    <input type="checkbox" id="privacy" name="privacy" required>
+                    <label for="privacy" class="form-label form-label--checkbox">
+                        <a href="#privacy-policy">プライバシーポリシー</a>に同意します
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--block">送信する</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
